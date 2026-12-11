@@ -28,7 +28,8 @@ Assisted with R scripts and statistics assignments, held weekly office hours, ad
 
 ::: {.role-meta}
 POL20020 Comparative Politics\
-INRL20040 International Relations: Introduction to Theories and Empirics
+INRL20040 International Relations: Introduction to Theories and Empirics\
+POL20050 Research Methods in Political Science (Spring 2027)
 :::
 
 Led two seminar groups; graded seminar essays, presentations and final-exam essays; drafted the essay marking rubric; supported module administration.

@@ -6,7 +6,7 @@
 DPhil, 2025–
 :   **Quantitative and Computational Social Science**, *University College Dublin*, Dublin, Ireland
     
-    > Thesis topic: spatial and network diffusion of inclusive peace negotiations in civil wars
+    > Thesis title: *Inclusion Under Uncertainty: Precedents, Disasters and the Politics of Exclusion in Civil War*
 
 MA, 2022–2025
 :   **International Relations**, *Seoul National University*, Seoul, South Korea
@@ -39,7 +39,10 @@ Article [NS]
 :  **Somboonkittichai, K.**, & D'Amico, E.  Who Governs After Disaster? Political Exclusion and Ethnic Rebel Service Provision.
 
 Article
-:   **Somboonkittichai, K.** Looking Next Door: Spatial Diffusion and the Thematic Content of Civil War Peace Agreements. 
+:   **Somboonkittichai, K.** Clustered or Diffused? Inclusivity in Civil War Peace Agreements
+
+Article
+:   **Somboonkittichai, K.**, & Dornschneider-Elkink, J. When Disaster Tips the Balance: Inclusive Negotiations and Peace Agreements in Civil War.
 
 
 ## TEACHING AND RESEARCH EXPERIENCE
@@ -48,21 +51,32 @@ Article
 :   **University College Dublin, School of Politics and International Relations (SPIRe)**
 
     > - **Teaching Assistant** *[Assisted with R scripts/statistics assignments, held weekly office hours; advised students on their research projects, delivered lectures, etc.]*, POL40950: Introduction to Statistics
-    > - **Head Tutor** *[Led two seminar groups; graded seminar essays, presentations and final-exam essays; drafted the essay marking rubric; supported module administration]*, POL20020: Comparative Politics; INRL20040: International Relations: Introduction to Theories and Empirics
+    > - **Head Tutor** *[Led two seminar groups; graded seminar essays, presentations and final-exam essays; drafted the essay marking rubric; supported module administration]*, POL20020: Comparative Politics; INRL20040: International Relations: Introduction to Theories and Empirics; POL20050: Research Methods in Political Science (Spring 2027)
     > - **Research Assistant** [Managed firm-level data from the Orbis database for Dr Yoo Sun Jung]
 
 ## CONFERENCE PRESENTATIONS 
 2027 -
-:   **International Studies Association (ISA) Annual Convention**, (accepted)
+:   **International Studies Association (ISA) Annual Convention**, Atlanta, USA, March (accepted)
+
+    > *Who Governs After Disaster? Political Exclusion and Ethnic Rebel Service Provision* (with Elisa D'Amico); *Learning Who to Let In: The Network Diffusion of Inclusive Peace Negotiations across Civil Wars*
 
 2027 -
-:   **Development Studies Association Ireland (DSAI) Annual Conference**, (accepted)
+:   **Political Studies Association (PSA) Annual Conference**, University of Hull, UK, 22–24 March (accepted)
+
+    > *Learning Who to Let In: The Network Diffusion of Inclusive Peace Negotiations across Civil Wars*
+
+2027 -
+:   **Development Studies Association Ireland (DSAI) Annual Conference**, Maynooth University, Ireland, 27–28 January (accepted)
 
 2026 -
-:   **Political Studies Association of Ireland (PSAI) Annual Conference**
+:   **Political Studies Association of Ireland (PSAI) Annual Conference**, Cork, Ireland, 16–18 October
+
+    > *Looking Next Door: The Spatial Diffusion of Inclusion Provisions in Civil War Peace Agreements*
 
 2026 -
-:   **Development Studies Association (DSA) Annual Conference**
+:   **Development Studies Association (DSA) Annual Conference**, University College Dublin, Ireland, 8–10 July
+
+    > *Spreading Inclusivity: Network Channels and Inclusive Peace Negotiations in Civil Wars*
 
 2026
 :   **Violence, Instability, and Peace (VIP) Workshop**, online, 7 October 
@@ -107,8 +121,11 @@ Article
 2026–
 :   **Development Studies Association (DSA)**
 
+2026–
+:   **Conflict Research Society (CRS)**
+
 2025–
-:   **UCD Centre for Peace and Conflict Research (CPCR)**, *Affiliated Student; Member, Early Career Researcher Cluster (2026–)*
+:   **UCD Centre for Peace and Conflict Research (CPCR)**, *Affiliated Student*
 
 2025–
 :   **UCD Centre for Democracy Research (CDR)**, *Member, Democracy and Inequality cluster*
@@ -138,6 +155,12 @@ Article
 
 ## PROFESSIONAL TRAINING
 
+2025–
+:   **Audited Postgraduate Modules, University College Dublin**, *PhD Econometrics 1; Causal Inference and Policy Evaluation; Statistical Network Analysis; AI and Large Language Models; GIS Principles and Applications; Urban Data Analytics; Geostatistics and Programming for GIS (Spring 2027); Social Networks Online and Off (Spring 2027)*
+
+2026
+:   **Introduction to Advanced Agentic AI Tools for Social Sciences**, *PSAI Computational Methods pre-conference workshop*, 16 October
+
 2026
 :   **Research Integrity Training**, *UCD Research Integrity Office*
 
@@ -159,7 +182,7 @@ Article
 ## COMPUTER AND TECHNICAL SKILLS
 
 &nbsp;
-:   **Software**: R, Stata, Quarto, LaTeX, Git/GitHub, Python, ArcGIS Pro 
+:   **Software**: R, Stata, Quarto, LaTeX, Git/GitHub, Python, ArcGIS Pro, QGIS
 &nbsp;
 :  **Statistical Methods**: Stochastic actor-oriented models; spatial lag models; fixed-effects panel models; difference-in-differences; entropy balancing; item response theory; multiple imputation; OLS; logistic and count models; survival analysis (Weibull, Cox-PH), etc.
 
