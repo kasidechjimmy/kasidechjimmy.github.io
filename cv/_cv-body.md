@@ -56,6 +56,11 @@ Article
 
 ## CONFERENCE PRESENTATIONS 
 2027 -
+:   **Midwest Political Science Association (MPSA) Annual Conference**, Chicago, USA, 1–4 April (accepted)
+
+    > *Legitimacy Tests: How Floods Activate Rebel Governance Among Excluded Ethnic Groups* (with Elisa D'Amico); *Learning Who to Let In: The Network Diffusion of Inclusive Peace Negotiations across Civil Wars*
+
+2027 -
 :   **International Studies Association (ISA) Annual Convention**, Atlanta, USA, March (accepted)
 
     > *Who Governs After Disaster? Political Exclusion and Ethnic Rebel Service Provision* (with Elisa D'Amico); *Learning Who to Let In: The Network Diffusion of Inclusive Peace Negotiations across Civil Wars*
