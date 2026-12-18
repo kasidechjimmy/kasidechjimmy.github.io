@@ -121,6 +121,9 @@ Article
 :   **International Studies Association (ISA)**, Peace Studies Section
 
 2026–
+:   **Midwest Political Science Association (MPSA)**
+
+2026–
 :   **Political Studies Association of Ireland (PSAI)**
 
 2026–
